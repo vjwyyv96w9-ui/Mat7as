@@ -1,0 +1,10 @@
+{
+  "name": "مطحس - مساعدك الشخصي",
+  "short_name": "مطحس",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "lang": "ar",
+  "dir": "rtl"
+}
